@@ -1,8 +1,8 @@
 {
   "stable": {
-    "min_required_version": "0.5.4",
+    "min_required_version": "0.5.8",
     "kill_switch": false,
-    "notice_message": "3D orthoanatomy는 이제 Microsoft Store에서만 배포됩니다. 이 설치판은 더 이상 실행되지 않습니다. 확인을 누르면 열리는 Microsoft Store 페이지에서 설치해 주세요.",
+    "notice_message": "3D orthoanatomy 새 버전(0.5.8)이 나왔습니다. 이 버전은 더 이상 실행되지 않습니다. 확인을 누르면 열리는 Microsoft Store 페이지에서 업데이트한 뒤 다시 실행해 주세요. (Store 앱 → 라이브러리 → 업데이트 받기)",
     "redirect_url": "https://apps.microsoft.com/detail/9NWFQXW7HHBD"
   },
   "beta": {
